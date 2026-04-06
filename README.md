@@ -1,7 +1,9 @@
 # Catch-All Email Verifier - Go Library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/enrow/catch-all-email-verifier-go.svg)](https://pkg.go.dev/github.com/enrow/catch-all-email-verifier-go)
+[![Go Reference](https://pkg.go.dev/badge/github.com/EnrowAPI/catch-all-email-verifier-go.svg)](https://pkg.go.dev/github.com/EnrowAPI/catch-all-email-verifier-go)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/EnrowAPI/catch-all-email-verifier-go)](https://github.com/EnrowAPI/catch-all-email-verifier-go)
+[![Last commit](https://img.shields.io/github/last-commit/EnrowAPI/catch-all-email-verifier-go)](https://github.com/EnrowAPI/catch-all-email-verifier-go/commits)
 
 Verify emails on catch-all domains with deterministic verification. Most verifiers mark catch-all emails as "risky" or "unknown" -- this one tells you if the specific mailbox actually exists.
 
@@ -16,7 +18,7 @@ Enrow uses deterministic verification techniques that go beyond SMTP handshake c
 ## Installation
 
 ```bash
-go get github.com/enrow/catch-all-email-verifier-go
+go get github.com/EnrowAPI/catch-all-email-verifier-go
 ```
 
 Requires Go 1.21+. Zero dependencies.
@@ -30,7 +32,7 @@ import (
 	"fmt"
 	"log"
 
-	catchallverifier "github.com/enrow/catch-all-email-verifier-go"
+	catchallverifier "github.com/EnrowAPI/catch-all-email-verifier-go"
 )
 
 func main() {
@@ -104,7 +106,7 @@ Paid plans start at **$17/mo** for 1,000 emails up to **$497/mo** for 100,000 em
 ## Documentation
 
 - [Enrow API documentation](https://docs.enrow.io)
-- [Full Enrow SDK](https://github.com/enrow/enrow-go) -- includes email finder, phone finder, reverse email lookup, and more
+- [Full Enrow SDK](https://github.com/EnrowAPI/enrow-go) -- includes email finder, phone finder, reverse email lookup, and more
 
 ## License
 
